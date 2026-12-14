@@ -1,0 +1,14 @@
+.mb-3{
+    display: flex;
+    width: 500px;
+    height: 50px;
+    margin-left: 500px;
+    margin-top: 300px;
+    padding-top: 10px;
+    padding-left: 100px;
+    justify-content: space-around;
+    align-content: stretch;
+    flex-wrap: nowrap;
+    flex-direction: column;
+
+}

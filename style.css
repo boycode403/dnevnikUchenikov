@@ -1,0 +1,170 @@
+body{
+    background-color: #f4f6f9;
+}
+table{
+    width: 100%;
+    margin-bottom: 20px;
+    border: 1px solid #989898;
+    border-collapse: collapse;
+}
+table th{
+    font-weight: bold;
+    padding: 5px;
+    background: #989898a4;
+    border: 2px solid #98989828;
+}
+table td{
+    border: 1px solid #989898a4;
+    padding: 5px;
+}
+table tbody tr:nth-child(odd){
+    background: #c0bebe63;
+}
+form{
+    padding-left: 10px;
+}
+select{
+    margin: 5px;
+    padding: 5px;
+}
+a{
+    text-decoration: none;
+    padding: 2px;
+    color: #464646a4;
+}
+.dobavlenie{
+    padding: 5px;    
+}
+.mes{
+    font-size: 14px;
+    margin-right: 10px;
+    color: #000000;
+    transition: .2s linear;
+    background: rgb(255, 253, 253);
+    border: 1px solid #9f9f9f;
+    background-color: #eaeaea;
+    width: 145px;
+    margin-left: 2px;
+}
+.btn-group{
+    display: flex;
+}
+.mes:hover, .mes.active{
+    border: 1px solid #777777;
+    background-color: #5f5f5f;
+    cursor: pointer;
+    color: #fff;
+    transition: background-color 0.2s ease-in, color 0.5s ease-in;
+}
+a.knopka{
+    font-size: 16px;
+    margin-right: 10px;
+    padding: 5px 10px;
+    color: #000000;
+    transition: .2s linear;
+    background: rgb(255, 253, 253);
+    border: 1px solid #9f9f9f;
+    background-color: #eaeaea;
+}
+a.knopka:hover, a.knopka.active2{
+    border: 1px solid #838385;
+    background-color: #393939;
+    cursor: pointer;
+    color: #fff;
+    transition: background-color 0.2s ease-in, color 0.5s ease-in;
+    
+}
+a:hover, a.active2{
+    color: #000000;
+}
+.table{
+    width: 70%;
+    margin-bottom: 20px;
+    border: 1px solid #989898;
+    border-collapse: collapse;
+}
+.table th{
+    font-weight: bold;
+    padding: 5px;
+    background: #989898a4;
+    border: 2px solid #98989828;
+}
+.table2 td{
+    border: 1px solid #989898a4;
+    padding: 5px;
+}
+.table2 tbody tr:nth-child(odd){
+    background: #c0bebe63;
+}
+a{
+    text-decoration: none;
+    padding: 2px;
+    color: #0c0c0ca4;
+}
+a:hover, a.active{
+    color: #000000;
+}
+.a{
+    margin: 5px;
+}
+form{
+    margin: 5px;
+}
+a.knopka{
+    margin-right: 10px;
+}
+.knopka :hover{
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #3c3c3d;
+    border-radius: 10px;
+    color: rgba(196, 188, 188, 0.623);
+    transition: .2s linear;
+    background: rgb(255, 253, 253);
+}
+input.zapolnenie{
+    width:  320px;
+    height: 30px;
+    margin: 5px;
+    padding: 3px;
+    text-align: center;
+}
+.dobavl{
+    width: 100px;
+    height: 30px;
+    margin: 5px;
+    padding: 3px;
+    text-align: center;
+}
+input[type=text] {
+  border: 2px solid #989898;
+  border-radius: 4px;
+}
+.Uchenik{
+    display: flex;
+    margin-left: 90%;
+    display: flex;
+}
+.admin{
+    margin-left: 90%;
+    display: flex;
+}
+.mb-3{
+    display: flex;
+    width: 500px;
+    height: 50px;
+    margin-left: 600px;
+    margin-top: 300px;
+    padding-top: 10px;
+    padding-left: 100px;
+    justify-content: space-around;
+    align-content: stretch;
+    flex-wrap: nowrap;
+    flex-direction: column;
+
+}
+.delet{
+    color: rgb(131, 8, 8);
+}
+.add{
+    background: #000;
+}
+
